@@ -4,6 +4,10 @@ PC와 모바일에서 메모를 작성하고 기기 간에 동기화하는 앱�
 
 **주요 기술** Electron · React · TypeScript · SQLite · Capacitor · Rust · WebAssembly
 
+## 서비스 화면
+
+<table><tr><td align="center"><strong>메모 목록과 검색</strong></td><td align="center"><strong>메모 작성</strong></td></tr><tr><td><img src="images/note-list.jpg" alt="메모 목록과 검색 화면" width="360"></td><td><img src="images/note-editor.jpg" alt="메모 편집 화면" width="360"></td></tr></table>
+
 ## 주요 기능
 
 - 메모 작성과 노트북별 정리
